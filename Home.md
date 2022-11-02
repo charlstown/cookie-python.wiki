@@ -27,27 +27,8 @@ To install this template you need cookiecutter previously installed. In this sec
 
 ### 2.1.1 Cookiecutter installation using apt-get
 
-Installing cookiecutter package on Ubuntu is as easy as running the following command on the terminal:
-
-```
-sudo apt-get update
-sudo apt-get install cookiecutter
-```
-
-### 2.1.2 Cookiecutter installation using PIP
-
-At the command line:
-
-```
-python3 -m pip install --user cookiecutter
-```
-
-### 2.1.3 Cookiecutter installation using Anaconda
-At the Anaconda shell:
-
-```
-conda install -c conda-forge cookiecutter
-```
+Installing cookiecutter package on Ubuntu is very easy, visit the link to the cookiecutter documentation to learn how to install it.
+[Install cookiecutter](https://cookiecutter.readthedocs.io/en/stable/installation.html#install-cookiecutter)
 
 
 ## 2.2 PyTemplate installation
