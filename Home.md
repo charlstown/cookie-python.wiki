@@ -7,6 +7,8 @@
 6. [Help wanted](#6-help-wanted)
 7. [Other links](#7-other-links)
 
+</br>
+
 # 1. What is PyTemplate
 
 A Python archetype to help me and others begin developing a coding project. The archetype follows a customizable project structure using cookiecutter as a template generator.
@@ -39,11 +41,51 @@ To generate a custom project from the template, follow these steps:
 
 # 3. Usage
 
-Explain all the steps to execute your app. Remember if it's for Linux/mac or windows or both, and help yourself with coding snippets to explain the commands.
+## 3.1 Test run
+After generating your first project, you can do a test run.
 
+(optional) Execute in the console this command to see the possible arguments.
 ```
-# Example of a code snippet
-python code/myapp.py -MyFlags
+python code/main.py -h
+```
+
+Run the code by the next command.
+```
+python code/main.py
+```
+
+The output should be something like this:
+```
+2022-11-02 19:51:36 [INFO] main.py - run (L101): [Initializing MyAwesomeProject]
+2022-11-02 19:51:36 [INFO] exampleclass.py - public_method (L41): This "public_method" is a method from ExampleClass.
+2022-11-02 19:51:36 [INFO] exampleclass.py - _private_method (L34): This "_private_method" is a method from ExampleClass.
+2022-11-02 19:51:36 [INFO] exampleclass.py - public_method (L43): This "Hello World" is a global variable.
+2022-11-02 19:51:36 [INFO] main.py - run (L110): [Exiting MyAwesomeProject app.Total elapsed time: 00:00:00.]
+```
+
+## 3.2 Starting to code your project
+
+We recommend starting coding your project with these tips:
+
+You can start creating your custom classes using the class "exampleclass.py" as the template.
+```
+class ExampleClass:
+"""
+Example class as a template for other classes. Explain the use of this class here.
+"""
+```
+
+You can instance your custom classes in the "main.py" file the same way we instanced ExampleClass.
+```
+# Global instances
+self.example_class = ExampleClass(logger=logger, config=config)
+```
+
+
+You can start orchestrating your methods from the "run" method from the App class in the "main.py" file.
+```
+# >>> Start your code here <<<
+self.example_class.public_method()
 ```
 
 
