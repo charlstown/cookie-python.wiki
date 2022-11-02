@@ -14,18 +14,40 @@ A Python archetype to help me and others begin developing a coding project. The 
 ## 1.1 What is cookiecutter
 A command-line utility that creates projects from cookiecutters (project templates), e.g. creating a Python package project from a Python package project template.
 
+Visit these links to learn more about cookiecutter.
 Documentation: https://cookiecutter.readthedocs.io/
 GitHub: https://github.com/cookiecutter/cookiecutter
 
 
-## 2. Installation
+# 2. Installation
 
-How to set up all requirements, versions everything needed to start running the app.
+To install this template you need cookiecutter previously installed. In this section, we explain how to install it.
 
-#### 	2.1 Sections
+## 2.1 Cookiecutter installation
 
-Create sub-sections if needed to divide the Installation by a hierarchy.
+### 2.1.1 Cookiecutter installation using apt-get
 
+Installing cookiecutter package on Ubuntu is as easy as running the following command on the terminal:
+
+```
+sudo apt-get update
+sudo apt-get install cookiecutter
+```
+
+### 2.1.2 Cookiecutter installation using PIP
+
+At the command line:
+
+```
+python3 -m pip install --user cookiecutter
+```
+
+### 2.1.3 Cookiecutter installation using Anaconda
+At the Anaconda shell:
+
+```
+conda install -c conda-forge cookiecutter
+```
 
 ## 3. Usage
 
