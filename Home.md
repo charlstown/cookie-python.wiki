@@ -7,7 +7,7 @@
 6. [Help wanted](#6-help-wanted)
 7. [Other links](#7-other-links)
 
-# 1. Description
+# 1. What is PyTemplate
 
 A Python archetype to help me and others begin developing a coding project. The archetype follows a customizable project structure using cookiecutter as a template generator.
 
