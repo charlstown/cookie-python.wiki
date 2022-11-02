@@ -1,8 +1,11 @@
 # Table of Contents
 1. [Description](#1-description)
-2. [Topic subtitle](#2-)
-3. [Topic subsubtitle](#Topic-subtitle-2)
-4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
+2. [Installation](#2-installation)
+3. [Usage](#3-usage)
+4. [Troubleshooting](#4-troubleshooting)
+5. [Disclaimer](#5-disclaimer)
+6. [Help wanted](#6-help-wanted)
+7. [Other links](#7-other-links)
 
 # 1. Description
 
@@ -44,12 +47,12 @@ Errors, future updates, or beta configurations. Explain why and how it could bre
 Explain the dos and don'ts of your app, what you take responsibility for, and where is the limit of its purpose.
 
 
-## 6. Help wanted
+## 6. Help Wanted
 
 Some extra help or clarification about the whole process. What you don't provide.
 
 
 ## 7. Other links
 
-References, contact or related repositories go here.
+References, contact, or related repositories go here.
 
