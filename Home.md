@@ -37,7 +37,7 @@ To generate a custom project from the template, follow these steps:
 - 3. Fill out the form in the console and the project will be generated at the end.
 
 
-## 3. Usage
+# 3. Usage
 
 Explain all the steps to execute your app. Remember if it's for Linux/mac or windows or both, and help yourself with coding snippets to explain the commands.
 
@@ -47,22 +47,22 @@ python code/myapp.py -MyFlags
 ```
 
 
-## 4. Troubleshooting
+# 4. Troubleshooting
 
 Errors, future updates, or beta configurations. Explain why and how it could break.
 
 
-## 5. Disclaimer
+# 5. Disclaimer
 
 Explain the dos and don'ts of your app, what you take responsibility for, and where is the limit of its purpose.
 
 
-## 6. Help Wanted
+# 6. Help Wanted
 
 Some extra help or clarification about the whole process. What you don't provide.
 
 
-## 7. Other links
+# 7. Other links
 
 References, contact, or related repositories go here.
 
