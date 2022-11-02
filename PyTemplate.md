@@ -54,9 +54,9 @@ conda install -c conda-forge cookiecutter
 To generate a custom project from the template, follow these steps:
 - 1. Navigate to the path where you desire to generate the project folder.
 - 2. Run the command cookie-cutter with the repository URL.
-```
-cookiecutter https://github.com/charlstown/py-template.git
-```
+  ```
+  cookiecutter https://github.com/charlstown/py-template.git
+  ```
 - 3. Fill out the form in the console and the project will be generated at the end.
 
 
