@@ -21,11 +21,7 @@ GitHub: https://github.com/cookiecutter/cookiecutter
 
 # 2. Installation
 
-To install this template you need cookiecutter previously installed. In this section, we explain how to install it.
-
 ## 2.1 Cookiecutter installation
-
-### 2.1.1 Cookiecutter installation using apt-get
 
 Installing cookiecutter package on Ubuntu is very easy, visit the link to the cookiecutter documentation to learn how to install it.
 [Install cookiecutter](https://cookiecutter.readthedocs.io/en/stable/installation.html#install-cookiecutter)
